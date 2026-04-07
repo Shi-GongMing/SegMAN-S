@@ -1,0 +1,12 @@
+# Optional acceleration stack for Linux + NVIDIA GPU users.
+# Install the core requirements first:
+# pip install -r requirements.txt
+#
+# Then choose the optional pieces you need.
+#
+# For SegMAN-style neighborhood attention with torch==2.1.2,
+# prefer the older NATTEN line rather than latest NATTEN.
+natten==0.17.3
+# Optional Mamba acceleration.
+causal-conv1d>=1.4.0
+mamba-ssm>=1.2.0
